@@ -12,11 +12,11 @@ pre: " <b> 1.11. </b> "
 ### Các công việc cần triển khai:
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | :--- | :--- | :--- | :--- | :--- |
-| 2 | - npm run build production.<br>- Script deploy-hosting.ps1 upload zip Amplify. | 20/07/2026 | 20/07/2026 | Amplify Hosting |
-| 3 | - Xác nhận URL live main.d2zv6ka00i1nyo.amplifyapp.com.<br>- Đồng bộ FRONTEND_URL / VNPay return URL. | 21/07/2026 | 21/07/2026 | Amplify Console |
-| 4 | - Tạo WAF Web ACL (CloudFront / us-east-1).<br>- Bật managed rules; gắn firewall trên Amplify. | 22/07/2026 | 22/07/2026 | AWS WAF |
-| 5 | - Test E2E: duyệt phim → ghế → VNPay → vé.<br>- Kiểm tra Admin + /health trên production. | 23/07/2026 | 23/07/2026 | Live app |
-| 6 | - Public repo GitHub; cập nhật README / DEPLOY docs.<br>- Ghi lại kiến trúc và checklist vận hành. | 24/07/2026 | 24/07/2026 | GitHub |
+| 6 | - npm run build production.<br>- Script deploy-hosting.ps1 upload zip Amplify. | 26/06/2026 | 26/06/2026 | Amplify Hosting |
+| 2 | - Xác nhận URL live main.d2zv6ka00i1nyo.amplifyapp.com.<br>- Đồng bộ FRONTEND_URL / VNPay return URL. | 29/06/2026 | 29/06/2026 | Amplify Console |
+| 3 | - Tạo WAF Web ACL (CloudFront / us-east-1).<br>- Bật managed rules; gắn firewall trên Amplify. | 30/06/2026 | 30/06/2026 | AWS WAF |
+| 4 | - Test E2E: duyệt phim → ghế → VNPay → vé.<br>- Kiểm tra Admin + /health trên production. | 01/07/2026 | 01/07/2026 | Live app |
+| 5 | - Public repo GitHub; cập nhật README / DEPLOY docs.<br>- Ghi lại kiến trúc và checklist vận hành. | 02/07/2026 | 02/07/2026 | GitHub |
 
 ### Kết quả đạt được:
 * Frontend production ổn định trên Amplify Hosting + WAF.

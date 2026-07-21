@@ -17,11 +17,11 @@ pre: " <b> 1.1. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | :--- | :--- | :--- | :--- | :--- |
-| 2 | - Làm quen với team và mentor tại AWS Việt Nam.<br>- Đọc và lưu ý các nội quy, tiêu chuẩn bảo mật nội bộ. | 11/05/2026 | 11/05/2026 | Hướng dẫn onboarding FCAJ / mentor |
-| 3 | - Tìm hiểu hệ sinh thái AWS.<br>- Thiết lập AWS account.<br>- Làm quen AWS Management Console. | 12/05/2026 | 12/05/2026 | Tài liệu AWS dành cho người mới bắt đầu |
-| 4 | - **Thực hành CLI:**<br>&emsp; + Cài đặt AWS CLI.<br>&emsp; + Cấu hình Access/Secret Key, Region.<br>&emsp; + Kiểm tra thông tin tài khoản bằng CLI. | 13/05/2026 | 13/05/2026 | Hướng dẫn AWS CLI |
-| 5 | - Tìm hiểu AWS IAM:<br>&emsp; + Users, Groups, Roles.<br>&emsp; + IAM Policies & JSON format.<br>&emsp; + Nguyên tắc Least Privilege. | 14/05/2026 | 14/05/2026 | Tài liệu AWS IAM |
-| 6 | - **Thực hành IAM:**<br>&emsp; + Tạo IAM Users & Group.<br>&emsp; + Thiết lập MFA cho tài khoản.<br>&emsp; + Tạo Role cấp quyền truy cập. | 15/05/2026 | 15/05/2026 | Thực hành MFA & Roles (IAM) |
+| 6 | - Làm quen với team và mentor tại AWS Việt Nam.<br>- Đọc và lưu ý các nội quy, tiêu chuẩn bảo mật nội bộ. | 17/04/2026 | 17/04/2026 | Hướng dẫn onboarding FCAJ / mentor |
+| 2 | - Tìm hiểu hệ sinh thái AWS.<br>- Thiết lập AWS account.<br>- Làm quen AWS Management Console. | 20/04/2026 | 20/04/2026 | Tài liệu AWS dành cho người mới bắt đầu |
+| 3 | - **Thực hành CLI:**<br>&emsp; + Cài đặt AWS CLI.<br>&emsp; + Cấu hình Access/Secret Key, Region.<br>&emsp; + Kiểm tra thông tin tài khoản bằng CLI. | 21/04/2026 | 21/04/2026 | Hướng dẫn AWS CLI |
+| 4 | - Tìm hiểu AWS IAM:<br>&emsp; + Users, Groups, Roles.<br>&emsp; + IAM Policies & JSON format.<br>&emsp; + Nguyên tắc Least Privilege. | 22/04/2026 | 22/04/2026 | Tài liệu AWS IAM |
+| 5 | - **Thực hành IAM:**<br>&emsp; + Tạo IAM Users & Group.<br>&emsp; + Thiết lập MFA cho tài khoản.<br>&emsp; + Tạo Role cấp quyền truy cập. | 23/04/2026 | 23/04/2026 | Thực hành MFA & Roles (IAM) |
 
 ### Kết quả đạt được tuần 1:
 * Hoàn tất thủ tục onboarding và nắm rõ quy tắc làm việc.

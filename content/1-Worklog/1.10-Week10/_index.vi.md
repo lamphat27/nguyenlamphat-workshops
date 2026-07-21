@@ -12,11 +12,11 @@ pre: " <b> 1.10. </b> "
 ### Các công việc cần triển khai:
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | :--- | :--- | :--- | :--- | :--- |
-| 2 | - Cấu hình VNPAY_TMN_CODE, VNPAY_HASH_SECRET.<br>- API tạo URL thanh toán + return URL. | 13/07/2026 | 13/07/2026 | VNPay sandbox docs |
-| 3 | - UI Checkout → redirect VNPay → Payment result.<br>- Phát hành e-ticket (mã vé / QR placeholder). | 14/07/2026 | 14/07/2026 | Frontend payment flow |
-| 4 | - Bật CloudWatch RUM (spirit-movie-rum).<br>- Gắn RUM SDK trên frontend. | 15/07/2026 | 15/07/2026 | CloudWatch RUM |
-| 5 | - Debug CORS, env, seat lock TTL.<br>- Xem Lambda logs / API latency trên CloudWatch. | 16/07/2026 | 16/07/2026 | CloudWatch Logs |
-| 6 | - Hoàn thiện Admin: Dashboard, Movies, Bookings, Traffic.<br>- Gán user vào nhóm Cognito admin. | 17/07/2026 | 17/07/2026 | Cognito Groups |
+| 6 | - Cấu hình VNPAY_TMN_CODE, VNPAY_HASH_SECRET.<br>- API tạo URL thanh toán + return URL. | 19/06/2026 | 19/06/2026 | VNPay sandbox docs |
+| 2 | - UI Checkout → redirect VNPay → Payment result.<br>- Phát hành e-ticket (mã vé / QR placeholder). | 22/06/2026 | 22/06/2026 | Frontend payment flow |
+| 3 | - Bật CloudWatch RUM (spirit-movie-rum).<br>- Gắn RUM SDK trên frontend. | 23/06/2026 | 23/06/2026 | CloudWatch RUM |
+| 4 | - Debug CORS, env, seat lock TTL.<br>- Xem Lambda logs / API latency trên CloudWatch. | 24/06/2026 | 24/06/2026 | CloudWatch Logs |
+| 5 | - Hoàn thiện Admin: Dashboard, Movies, Bookings, Traffic.<br>- Gán user vào nhóm Cognito admin. | 25/06/2026 | 25/06/2026 | Cognito Groups |
 
 ### Kết quả đạt được:
 * Thanh toán VNPay sandbox và e-ticket hoạt động end-to-end.

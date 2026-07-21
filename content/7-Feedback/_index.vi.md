@@ -26,7 +26,7 @@ Bên cạnh đó, Ban tổ chức và đội ngũ hỗ trợ luôn tạo điều
 
 ### 3. Sự phù hợp giữa nội dung thực tập và chuyên ngành
 
-Nội dung thực tập có sự liên kết chặt chẽ với chuyên ngành **Machine Learning**, đồng thời mở rộng sang **Cloud Computing**, kiến trúc serverless và phát triển ứng dụng web trên AWS.
+Nội dung thực tập có sự liên kết chặt chẽ với chuyên ngành **Computer Networking**, đồng thời mở rộng sang **Cloud Computing**, kiến trúc serverless và phát triển ứng dụng web trên AWS.
 
 Thông qua việc nghiên cứu và triển khai dự án **Movie Ticket Booking Platform**, em có cơ hội vận dụng kiến thức đã học về lập trình, phân tích hệ thống và xử lý dữ liệu, đồng thời tiếp cận nhiều dịch vụ AWS như **Amplify Gen 2**, **Amazon Cognito**, **API Gateway**, **AWS Lambda**, **Amazon DynamoDB**, **Amazon SQS**, **Amplify Hosting / CloudFront**, **AWS WAF** và **CloudWatch RUM**, cùng tích hợp thanh toán **VNPay sandbox**.
 

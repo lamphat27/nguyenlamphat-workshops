@@ -13,11 +13,11 @@ pre: " <b> 1.4. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | :--- | :--- | :--- | :--- | :--- |
-| 2 | - Thiết kế VPC:<br>&emsp; + IP Addressing (CIDR).<br>&emsp; + Public/Private Subnets.<br>&emsp; + Internet Gateway (IGW). | 01/06/2026 | 01/06/2026 | Tài liệu Amazon VPC |
-| 3 | - **Thực hành Networking:**<br>&emsp; + Khởi tạo VPC.<br>&emsp; + Định tuyến Traffic qua Route Tables. | 02/06/2026 | 02/06/2026 | Hướng dẫn Route Tables & Internet Gateway |
-| 4 | - Tìm hiểu Bảo mật tầng Subnet:<br>&emsp; + Network ACLs (NACL).<br>&emsp; + Phân biệt Stateful (SG) và Stateless (NACL). | 03/06/2026 | 03/06/2026 | Tài liệu Network ACL |
-| 5 | - **Triển khai chính sách bảo mật:**<br>&emsp; + Thiết lập NACL chặn/cho phép IP.<br>&emsp; + Cấu hình Security Groups chặt chẽ. | 04/06/2026 | 04/06/2026 | So sánh Security Groups và NACL |
-| 6 | - **Kiểm tra luồng mạng:**<br>&emsp; + Test kết nối giữa các Subnet.<br>&emsp; + Phân tích Packet flow. | 05/06/2026 | 05/06/2026 | Hướng dẫn kiểm tra kết nối VPC |
+| 6 | - Thiết kế VPC:<br>&emsp; + IP Addressing (CIDR).<br>&emsp; + Public/Private Subnets.<br>&emsp; + Internet Gateway (IGW). | 08/05/2026 | 08/05/2026 | Tài liệu Amazon VPC |
+| 2 | - **Thực hành Networking:**<br>&emsp; + Khởi tạo VPC.<br>&emsp; + Định tuyến Traffic qua Route Tables. | 11/05/2026 | 11/05/2026 | Hướng dẫn Route Tables & Internet Gateway |
+| 3 | - Tìm hiểu Bảo mật tầng Subnet:<br>&emsp; + Network ACLs (NACL).<br>&emsp; + Phân biệt Stateful (SG) và Stateless (NACL). | 12/05/2026 | 12/05/2026 | Tài liệu Network ACL |
+| 4 | - **Triển khai chính sách bảo mật:**<br>&emsp; + Thiết lập NACL chặn/cho phép IP.<br>&emsp; + Cấu hình Security Groups chặt chẽ. | 13/05/2026 | 13/05/2026 | So sánh Security Groups và NACL |
+| 5 | - **Kiểm tra luồng mạng:**<br>&emsp; + Test kết nối giữa các Subnet.<br>&emsp; + Phân tích Packet flow. | 14/05/2026 | 14/05/2026 | Hướng dẫn kiểm tra kết nối VPC |
 
 ### Kết quả đạt được tuần 4:
 * Xây dựng thành công VPC hoàn chỉnh với Public và Private Subnet.

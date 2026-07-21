@@ -5,19 +5,19 @@ weight: 1
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-### Week 9 goals:
-* Build the serverless backend: API Gateway, Lambda, DynamoDB, SQS.
-* Complete seat-lock and async booking creation flow.
+### Week 9 Objectives:
+* Build serverless backend: API Gateway, Lambda, DynamoDB, SQS.
+* Finalize seat locking flow and asynchronous booking creation.
 
-### Tasks:
-| Day | Work | Start | End | Reference Material |
+### Tasks to be implemented:
+| Day | Tasks | Start Date | Completion Date | Reference Material |
 | :--- | :--- | :--- | :--- | :--- |
-| 2 | - Add booking-api Lambda + HTTP API (movie-booking-api).<br>- Routes GET /health, ANY /{proxy+}. | 06/07/2026 | 06/07/2026 | API Gateway HTTP API |
-| 3 | - Create DynamoDB BookingStoreTable (pk/sk, TTL).<br>- Map Amplify Data tables (Movie, Booking, Ticket…). | 07/07/2026 | 07/07/2026 | DynamoDB single-table |
-| 4 | - Create SQS BookingQueue + DLQ.<br>- booking-worker Lambda consumes the queue. | 08/07/2026 | 08/07/2026 | SQS + Lambda ESM |
-| 5 | - Seat-lock / create-booking APIs.<br>- Set VITE_API_URL from amplify_outputs.json. | 09/07/2026 | 09/07/2026 | Project backend.ts |
-| 6 | - Test /health, /movies, seat lock on sandbox.<br>- Review least-privilege Lambda IAM roles. | 10/07/2026 | 10/07/2026 | AWS Console |
+| Fri | - Add booking-api Lambda + HTTP API (movie-booking-api).<br>- Route GET /health, ANY /{proxy+}. | 12/06/2026 | 12/06/2026 | API Gateway HTTP API |
+| Mon | - Create DynamoDB BookingStoreTable (pk/sk, TTL).<br>- Map Amplify Data tables (Movie, Booking, Ticket…). | 15/06/2026 | 15/06/2026 | DynamoDB single-table |
+| Tue | - Create SQS BookingQueue + DLQ.<br>- Lambda booking-worker consume queue. | 16/06/2026 | 16/06/2026 | SQS + Lambda ESM |
+| Wed | - API lock seats / create booking.<br>- Update VITE_API_URL from amplify_outputs.json. | 17/06/2026 | 17/06/2026 | Project backend.ts |
+| Thu | - Test /health, /movies, lock seats on sandbox.<br>- Review least privilege IAM role for Lambda. | 18/06/2026 | 18/06/2026 | AWS Console |
 
-### Outcomes:
-* Serverless backend live: API → Lambda → DynamoDB / SQS.
-* Sync booking path + async worker running in sandbox.
+### Week 9 Achievements:
+* Serverless backend operational: API → Lambda → DynamoDB / SQS.
+* Synchronous ticketing flow + asynchronous worker running on sandbox.

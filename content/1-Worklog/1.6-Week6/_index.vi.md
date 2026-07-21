@@ -11,11 +11,11 @@ pre: " <b> 1.6. </b> "
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | :--- | :--- | :--- | :--- | :--- |
-| 2 | - Tìm hiểu Hypervisors (Type 1 & 2). | 15/06/2026 | 15/06/2026 | Tài liệu ảo hóa cloud / Hypervisor |
-| 3 | - Giới thiệu về RMM (Remote Monitoring). | 16/06/2026 | 16/06/2026 | Tổng quan khái niệm RMM |
-| 4 | - Triển khai nền tảng Domotz. | 17/06/2026 | 17/06/2026 | Tài liệu nền tảng Domotz |
-| 5 | - Cấu hình giám sát thiết bị mạng. | 18/06/2026 | 18/06/2026 | Hướng dẫn giám sát thiết bị Domotz |
-| 6 | - Phân tích dữ liệu từ Domotz. | 19/06/2026 | 19/06/2026 | Hướng dẫn phân tích dữ liệu Domotz |
+| 6 | - Tìm hiểu Hypervisors (Type 1 & 2). | 22/05/2026 | 22/05/2026 | Tài liệu ảo hóa cloud / Hypervisor |
+| 2 | - Giới thiệu về RMM (Remote Monitoring). | 25/05/2026 | 25/05/2026 | Tổng quan khái niệm RMM |
+| 3 | - Triển khai nền tảng Domotz. | 26/05/2026 | 26/05/2026 | Tài liệu nền tảng Domotz |
+| 4 | - Cấu hình giám sát thiết bị mạng. | 27/05/2026 | 27/05/2026 | Hướng dẫn giám sát thiết bị Domotz |
+| 5 | - Phân tích dữ liệu từ Domotz. | 28/05/2026 | 28/05/2026 | Hướng dẫn phân tích dữ liệu Domotz |
 
-### Kết quả: Nắm bắt kiến trúc ảo hóa và vận hành thành công công cụ giám sát mạng.
-
+### Kết quả đạt được tuần 6:
+* Nắm bắt kiến trúc ảo hóa và vận hành thành công công cụ giám sát mạng.

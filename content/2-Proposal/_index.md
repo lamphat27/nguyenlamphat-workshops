@@ -19,7 +19,7 @@ The **Movie Ticket Booking Platform** handles concurrent ticket sales during pea
 ### 3. Solution Architecture
 Flow: browse movies → select showtime → lock seats → booking → (optional) VNPay → e-ticket.
 
-![Movie Ticket Booking Platform Architecture](/images/2-Proposal/architecture.png)
+![Movie Ticket Booking Platform Architecture](/images/2-Proposal/kientruc.jpg)
 
 **AWS Services Used:**
 * **Amazon Cognito:** Sign-up / sign-in; `admin` group for the admin panel.

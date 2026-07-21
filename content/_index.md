@@ -11,25 +11,25 @@ chapter: false
 
 
 ### Student Information:
-&emsp; **Full Name:** DOAN DINH HOANG
+&emsp; **Full Name:** NGUYEN LAM PHAT
 
-&emsp; **Phone Number:** 0947791786
+&emsp; **Phone Number:** 0358447493
 
-&emsp; **Email:** dinhhoang.chbt2@gmail.com
+&emsp; **Email:** nphat1080@gmail.com
 
 &emsp; **University:** Ho Chi Minh City University of Technology (HUTECH)
 
-&emsp; **Major:** Machine Learning
+&emsp; **Major:** Information Technology (Computer Networking)
 
-&emsp; **Class:** 22DTHG3 
+&emsp; **Class:** 22DTHH1
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
 &emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** From 11/05/2026 to 11/08/2026
+&emsp; **Internship Duration:** From April 17, 2026 to July 30, 2026
 
-![Doan Dinh Hoang](/images/doandinhhoang.png)
+![Nguyen Lam Phat](/images/nguyenlamphat.png)
 
 ### Report Content
 

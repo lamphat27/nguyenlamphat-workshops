@@ -6,10 +6,10 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-This internship was completed over **12 weeks** (11/05/2026 — 11/08/2026) and includes two phases:
+This internship program is conducted over **12 weeks** (April 17, 2026 — July 30, 2026), divided into 2 phases:
 
-- **Weeks 1–7:** Foundation AWS labs covering IAM, S3, EC2, EFS, VPC, routing, Linux, and monitoring.
-- **Weeks 8–12:** Graduation project **Movie Ticket Booking Platform** on AWS Serverless (Amplify Gen 2, Cognito, API Gateway, Lambda, DynamoDB, SQS, VNPay, Amplify Hosting, WAF, CloudWatch RUM) and the workshop report.
+- **Weeks 1–7:** Complete foundational AWS labs covering IAM, S3, EC2, EFS, VPC, routing, Linux, and monitoring.
+- **Weeks 8–12:** Implement the **Movie Ticket Booking Platform** project on AWS Serverless (Amplify Gen 2, Cognito, API Gateway, Lambda, DynamoDB, SQS, VNPay, Amplify Hosting, WAF, CloudWatch RUM) and finalize the workshop report.
 
 Weekly contents:
 

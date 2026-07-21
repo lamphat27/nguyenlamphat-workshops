@@ -7,25 +7,26 @@ chapter: false
 
 # Báo cáo thực tập
 ### Thông tin sinh viên:
-&emsp; **Họ và tên:** ĐOÀN ĐÌNH HOÀNG
+&emsp; **Họ và tên:** Nguyễn Lâm Phát
 
-&emsp; **Số điện thoại:** 0947791786
+&emsp; **Số điện thoại:** 0358447493
 
-&emsp; **Email:** dinhhoang.chbt2@gmail.com
+&emsp; **Email:** nphat1080@gmail.com
+
 
 &emsp; **Trường:** ĐH Công nghệ TP.HCM (HUTECH)
 
-&emsp; **Ngành:** Machine Learning
+&emsp; **Ngành:** công nghệ thông tin(mạng máy tính)
 
-&emsp; **Lớp:** 22DTHG3 
+&emsp; **Lớp:** 22DTHH1 
 
 &emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Viet Nam
 
 &emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Thời gian thực tập:** Từ ngày 11/05/2026 đến ngày 11/08/2026
+&emsp; **Thời gian thực tập:** Từ ngày 17/04/2026 đến ngày 30/07/2026
 
-![Đoàn Đình Hoàng](/images/doandinhhoang.png)
+![Nguyễn Lâm Phát](/images/nguyenlamphat.png)
 
 
 

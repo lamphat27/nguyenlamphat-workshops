@@ -20,7 +20,7 @@ Nền tảng **Movie Ticket Booking Platform** giải quyết bài toán đặt 
 ### 3. Kiến trúc giải pháp
 Quy trình: duyệt phim → chọn suất → khóa ghế → booking → (tuỳ chọn) VNPay → e-ticket.
 
-![Kiến trúc hệ thống đặt vé xem phim trên AWS](/images/2-Proposal/architecture.png)
+![Kiến trúc hệ thống đặt vé xem phim trên AWS](/images/2-Proposal/kientruc.jpg)
 
 **Dịch vụ AWS sử dụng:**
 * **Amazon Cognito:** Đăng ký / đăng nhập; nhóm admin cho trang quản trị.
