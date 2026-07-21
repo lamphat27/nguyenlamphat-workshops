@@ -1,4 +1,4 @@
-baseURL = "https://lamphat27.github.io/NguyenLamPhat-workshop/"
+baseURL = "https://lamphat27.github.io/nguyenlamphat-workshops/"
 relativeURLs = true
 canonifyURLs = true
 defaultContentLanguage = "en"
